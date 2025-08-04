@@ -1,0 +1,11 @@
+.contenedorMain {
+  display: flex;
+  justify-content: space-between;
+  bottom: 0;
+}
+
+.nombre {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}

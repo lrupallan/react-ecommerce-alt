@@ -1,0 +1,5 @@
+.mainContainer {
+  display: flex;
+  background-color: whitesmoke;
+  padding: 1em;
+}
